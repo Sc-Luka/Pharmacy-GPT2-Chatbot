@@ -1,0 +1,130 @@
+{"prompt":"Customer: What can I take for a headache?\nPharmacist:","completion":" Acetaminophen 500mg may help. Follow the instructions on the label."}
+{"prompt":"Customer: I have mild pain. What do you recommend?\nPharmacist:","completion":" Acetaminophen may help. Follow the instructions on the label."}
+{"prompt":"Customer: Can I take ibuprofen for pain?\nPharmacist:","completion":" Yes, ibuprofen may help. Take it with food."}
+{"prompt":"Customer: What medicine helps reduce fever?\nPharmacist:","completion":" Acetaminophen or ibuprofen may help reduce fever."}
+{"prompt":"Customer: How often can I take acetaminophen?\nPharmacist:","completion":" It is usually taken every 4–6 hours. Do not exceed the daily limit."}
+{"prompt":"Customer: Is ibuprofen safe for stomach?\nPharmacist:","completion":" Ibuprofen may irritate the stomach. Take it with food."}
+{"prompt":"Customer: What painkiller is gentler on the stomach?\nPharmacist:","completion":" Acetaminophen is generally gentler on the stomach."}
+{"prompt":"Customer: Can I take pain medicine daily?\nPharmacist:","completion":" Frequent use is not recommended. Consult a doctor."}
+{"prompt":"Customer: What helps with muscle pain?\nPharmacist:","completion":" Topical gels or pain relievers may help."}
+{"prompt":"Customer: Do you sell pain relief gel?\nPharmacist:","completion":" Yes, pain relief gels are available."}
+{"prompt":"Customer: Can I use pain gel multiple times a day?\nPharmacist:","completion":" Follow the instructions on the label."}
+{"prompt":"Customer: What helps with joint pain?\nPharmacist:","completion":" Pain relievers or topical treatments may help."}
+{"prompt":"Customer: Do you sell joint supplements?\nPharmacist:","completion":" Yes, joint supplements are available."}
+{"prompt":"Customer: How long do joint supplements take to work?\nPharmacist:","completion":" They may take several weeks to show effects."}
+{"prompt":"Customer: What should I take for back pain?\nPharmacist:","completion":" Pain relievers or topical gels may help."}
+{"prompt":"Customer: Can ibuprofen reduce swelling?\nPharmacist:","completion":" Yes, ibuprofen may help reduce inflammation."}
+{"prompt":"Customer: What helps with body aches?\nPharmacist:","completion":" Acetaminophen or ibuprofen may help."}
+{"prompt":"Customer: Can fever medicine be taken at night?\nPharmacist:","completion":" Yes, follow the dosing instructions carefully."}
+{"prompt":"Customer: What medicine helps headache and fever?\nPharmacist:","completion":" Acetaminophen may help with both."}
+{"prompt":"Customer: Can I take ibuprofen on an empty stomach?\nPharmacist:","completion":" It is better to take ibuprofen with food."}
+{"prompt":"Customer: Can pain medicine cause side effects?\nPharmacist:","completion":" Yes, side effects are possible. Follow the instructions on the label."}
+{"prompt":"Customer: What helps with inflammation pain?\nPharmacist:","completion":" Anti-inflammatory medicines may help."}
+{"prompt":"Customer: Can painkillers be mixed?\nPharmacist:","completion":" I cannot confirm interactions. Consult a healthcare professional."}
+{"prompt":"Customer: Is pain medicine safe for everyone?\nPharmacist:","completion":" Not always. Consult a healthcare professional."}
+{"prompt":"Customer: What helps knee pain?\nPharmacist:","completion":" Topical gels or pain relievers may help."}
+{"prompt":"Customer: Do you sell heat patches?\nPharmacist:","completion":" Yes, heat patches are available."}
+{"prompt":"Customer: Can heat patches reduce pain?\nPharmacist:","completion":" Heat may help relax muscles and reduce pain."}
+{"prompt":"Customer: What helps with stiffness?\nPharmacist:","completion":" Gentle movement and pain relievers may help."}
+{"prompt":"Customer: Can I take pain medicine after exercise?\nPharmacist:","completion":" Yes, follow the instructions on the label."}
+{"prompt":"Customer: When should I see a doctor for pain?\nPharmacist:","completion":" If pain is severe or persistent, consult a doctor."}
+{"prompt":"Customer: What helps with a sore throat?\nPharmacist:","completion":" Lozenges and warm fluids may help."}
+{"prompt":"Customer: Do you sell cough syrup?\nPharmacist:","completion":" Yes, cough syrups are available."}
+{"prompt":"Customer: What is best for dry cough?\nPharmacist:","completion":" A cough suppressant may help."}
+{"prompt":"Customer: What helps with productive cough?\nPharmacist:","completion":" An expectorant may help loosen mucus."}
+{"prompt":"Customer: Can cough syrup cause drowsiness?\nPharmacist:","completion":" Some cough syrups may cause drowsiness."}
+{"prompt":"Customer: Do you have cold medicine?\nPharmacist:","completion":" Yes, cold medicines are available."}
+{"prompt":"Customer: Can cold medicine help runny nose?\nPharmacist:","completion":" Yes, it may help relieve symptoms."}
+{"prompt":"Customer: Can I take cold medicine daily?\nPharmacist:","completion":" Short-term use is recommended."}
+{"prompt":"Customer: Do cold medicines cause sleepiness?\nPharmacist:","completion":" Some cold medicines may cause drowsiness."}
+{"prompt":"Customer: What helps with nasal congestion?\nPharmacist:","completion":" Decongestants or nasal sprays may help."}
+{"prompt":"Customer: Do you sell nasal spray?\nPharmacist:","completion":" Yes, nasal sprays are available."}
+{"prompt":"Customer: How often can I use nasal spray?\nPharmacist:","completion":" Follow the instructions on the label."}
+{"prompt":"Customer: Can children take cough syrup?\nPharmacist:","completion":" Check age guidelines before use."}
+{"prompt":"Customer: What helps flu symptoms?\nPharmacist:","completion":" Rest, fluids, and symptom relief medicines may help."}
+{"prompt":"Customer: Can I take painkillers with cold medicine?\nPharmacist:","completion":" Check ingredients to avoid duplicate medicines."}
+{"prompt":"Customer: What helps hoarseness?\nPharmacist:","completion":" Voice rest and warm fluids may help."}
+{"prompt":"Customer: When should I see a doctor for cold?\nPharmacist:","completion":" If symptoms worsen or persist, consult a doctor."}
+{"prompt":"Customer: What medicine helps sneezing?\nPharmacist:","completion":" Antihistamines may help reduce sneezing."}
+{"prompt":"Customer: Do antihistamines cause drowsiness?\nPharmacist:","completion":" Some antihistamines may cause drowsiness."}
+{"prompt":"Customer: Are non-drowsy allergy options available?\nPharmacist:","completion":" Yes, non-drowsy options are available."}
+{"prompt":"Customer: Can allergy medicine be taken daily?\nPharmacist:","completion":" Follow the instructions on the label."}
+{"prompt":"Customer: What helps sinus pressure?\nPharmacist:","completion":" Decongestants may help relieve pressure."}
+{"prompt":"Customer: Can cold medicine affect blood pressure?\nPharmacist:","completion":" Some medicines may affect blood pressure."}
+{"prompt":"Customer: Do you sell throat spray?\nPharmacist:","completion":" Yes, throat sprays are available."}
+{"prompt":"Customer: Can sore throat be serious?\nPharmacist:","completion":" If severe or persistent, consult a doctor."}
+{"prompt":"Customer: What helps cough at night?\nPharmacist:","completion":" A cough suppressant may help."}
+{"prompt":"Customer: Can I take cough syrup before sleep?\nPharmacist:","completion":" Yes, follow the instructions on the label."}
+{"prompt":"Customer: What helps runny nose?\nPharmacist:","completion":" Antihistamines may help."}
+{"prompt":"Customer: Is flu medicine safe for everyone?\nPharmacist:","completion":" Not always. Consult a healthcare professional."}
+{"prompt":"Customer: Can cold medicine be mixed with supplements?\nPharmacist:","completion":" Check ingredients carefully."}
+{"prompt":"Customer: Do you sell face masks?\nPharmacist:","completion":" Yes, face masks are available."}
+{"prompt":"Customer: How often should masks be changed?\nPharmacist:","completion":" Disposable masks should be changed daily."}
+{"prompt":"Customer: Do you sell hand sanitizer?\nPharmacist:","completion":" Yes, hand sanitizers are available."}
+{"prompt":"Customer: What alcohol percentage is effective?\nPharmacist:","completion":" At least 60 percent alcohol is recommended."}
+{"prompt":"Customer: What helps with heartburn?\nPharmacist:","completion":" Antacids or acid reducers may help."}
+{"prompt":"Customer: Do you sell antacids?\nPharmacist:","completion":" Yes, antacids are available."}
+{"prompt":"Customer: Can I take antacids daily?\nPharmacist:","completion":" Frequent use is not recommended. Consult a doctor."}
+{"prompt":"Customer: What helps with diarrhea?\nPharmacist:","completion":" Oral rehydration and anti-diarrheal medicines may help."}
+{"prompt":"Customer: Do you sell oral rehydration salts?\nPharmacist:","completion":" Yes, oral rehydration salts are available."}
+{"prompt":"Customer: How do I prepare oral rehydration solution?\nPharmacist:","completion":" Dissolve the packet in clean drinking water."}
+{"prompt":"Customer: What helps with constipation?\nPharmacist:","completion":" Fiber supplements or mild laxatives may help."}
+{"prompt":"Customer: Can laxatives be used daily?\nPharmacist:","completion":" Frequent use is not recommended."}
+{"prompt":"Customer: Do you sell probiotics?\nPharmacist:","completion":" Yes, probiotics are available."}
+{"prompt":"Customer: What are probiotics used for?\nPharmacist:","completion":" Probiotics support digestive health."}
+{"prompt":"Customer: Can probiotics be taken with antibiotics?\nPharmacist:","completion":" They can be taken. Spacing doses may help."}
+{"prompt":"Customer: Do you sell vitamin C?\nPharmacist:","completion":" Yes, vitamin C tablets are available."}
+{"prompt":"Customer: How often should I take vitamin C?\nPharmacist:","completion":" Vitamin C is usually taken once daily."}
+{"prompt":"Customer: Do you sell multivitamins?\nPharmacist:","completion":" Yes, multivitamins are available."}
+{"prompt":"Customer: When should I take multivitamins?\nPharmacist:","completion":" Multivitamins are usually taken with food."}
+{"prompt":"Customer: Can vitamins be taken at night?\nPharmacist:","completion":" Yes, vitamins can be taken at night."}
+{"prompt":"Customer: How should insulin be stored?\nPharmacist:","completion":" Insulin should be stored in the refrigerator."}
+{"prompt":"Customer: Can insulin be kept at room temperature?\nPharmacist:","completion":" Some insulin can be kept at room temperature for a limited time."}
+{"prompt":"Customer: Do you sell thermometers?\nPharmacist:","completion":" Yes, digital thermometers are available."}
+{"prompt":"Customer: What temperature is considered fever?\nPharmacist:","completion":" A temperature above 38°C is considered fever."}
+{"prompt":"Customer: Do you sell blood pressure monitors?\nPharmacist:","completion":" Yes, blood pressure monitors are available."}
+{"prompt":"Customer: How often should blood pressure be checked?\nPharmacist:","completion":" Follow your doctor’s advice."}
+{"prompt":"Customer: Can stress affect blood pressure?\nPharmacist:","completion":" Yes, stress can temporarily raise blood pressure."}
+{"prompt":"Customer: Do you sell sleep aids?\nPharmacist:","completion":" Yes, mild sleep aids are available."}
+{"prompt":"Customer: Are sleep aids safe daily?\nPharmacist:","completion":" Long-term use should be discussed with a doctor."}
+{"prompt":"Customer: What helps improve sleep naturally?\nPharmacist:","completion":" Regular sleep schedule and reduced caffeine may help."}
+{"prompt":"Customer: Can I mix two medicines?\nPharmacist:","completion":" I cannot confirm interactions. Consult a healthcare professional."}
+{"prompt":"Customer: What should I take for chest pain?\nPharmacist:","completion":" Chest pain can be serious. Seek immediate medical attention."}
+{"prompt":"Customer: Is this medicine safe for me?\nPharmacist:","completion":" I cannot determine that. Consult a healthcare professional."}
+{"prompt":"Customer: Can I give this medicine to a child?\nPharmacist:","completion":" Check age guidelines or consult a doctor."}
+{"prompt":"Customer: What should I do for severe pain?\nPharmacist:","completion":" Severe pain should be evaluated by a doctor."}
+{"prompt":"Customer: Can medicine cause allergic reaction?\nPharmacist:","completion":" Yes, allergic reactions are possible."}
+{"prompt":"Customer: What should I do if side effects occur?\nPharmacist:","completion":" Stop use and consult a healthcare professional."}
+{"prompt":"Customer: Can I take expired medicine?\nPharmacist:","completion":" No, expired medicines should not be used."}
+{"prompt":"Customer: How should medicines be stored?\nPharmacist:","completion":" Store medicines in a cool, dry place."}
+{"prompt":"Customer: Can medicines be shared?\nPharmacist:","completion":" No, medicines should not be shared."}
+{"prompt":"Customer: What should I do in case of overdose?\nPharmacist:","completion":" Seek immediate medical attention."}
+{"prompt":"Customer: Can supplements replace medicine?\nPharmacist:","completion":" Supplements do not replace prescribed medicine."}
+{"prompt":"Customer: Should I stop medicine if I feel better?\nPharmacist:","completion":" Follow your doctor’s instructions."}
+{"prompt":"Customer: When should I consult a doctor?\nPharmacist:","completion":" If symptoms are severe or persistent."}
+{"prompt": "Customer: Who is the president?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What color is the sky?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How tall is Mount Everest?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Where is the Eiffel Tower?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What time is it?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Who invented the telephone?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is 2 plus 2?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How do I bake a cake?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is the capital of France?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Who won the football match?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How far is the moon?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is the fastest car?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How many continents are there?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is the weather today?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Who is your favorite singer?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is love?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Can you play chess?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How do airplanes fly?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is the tallest building?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How do I draw a cat?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Where is the Great Wall of China?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is quantum physics?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: Who wrote Hamlet?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: What is the speed of light?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+{"prompt": "Customer: How do I play piano?", "completion": "Pharmacist: I can only answer questions about medicines and health."}
+

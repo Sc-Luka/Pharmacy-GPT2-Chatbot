@@ -1,0 +1,27 @@
+# Ignore virtual environment
+env/
+.venv/
+venv/
+
+# Ignore models
+model/
+*.pt
+*.pth
+*.safetensors
+*.json
+*.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
